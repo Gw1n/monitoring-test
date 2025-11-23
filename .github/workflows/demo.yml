@@ -1,0 +1,17 @@
+name: Demo Workflow
+on: [workflow_dispatch]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Start
+        run: echo "Starting job..."
+      
+      - name: Long Step
+        run: |
+          echo "Working..."
+          sleep 10
+          
+      - name: Finish
+        run: echo "Done!"
